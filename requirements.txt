@@ -1,0 +1,25 @@
+# Core DB
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.30
+
+# Data processing
+pandas==2.2.2
+numpy==1.26.4
+
+# Google Sheets integration
+gspread==6.1.2
+google-auth==2.29.0
+google-auth-oauthlib==1.2.0
+
+# Excel / Workbook
+openpyxl==3.1.2
+
+# Tableau Server Client (REST API + Hyper publish)
+tableauserverclient==0.30
+tableauhyperapi==0.0.20240
+
+# Scheduling / orchestration (Airflow is server-installed; these are local deps)
+apache-airflow==2.9.1
+
+# Logging / utils
+python-dotenv==1.0.1
